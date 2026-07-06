@@ -1,4 +1,11 @@
-## Hi there 👋
+
+# 👋 Hi there, it's me
+
+2x co-founder CTO in digital health, longevity, AI, SaaS. Curious about almost everything. Vibecoding either our obsolescence or our overcoming.
+
+Worked for decades in all-things tech with healthcare, software, and engineering organizations. Now mainly Claude Code does that for me. I still need to handle humans and metal. For now.
+
+Most of my code lives in private repos, but I like to contribute to open source whenever I can - some commits even made it to Rails core once! 🤗
 
 <!--
 **mboonne/mboonne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
